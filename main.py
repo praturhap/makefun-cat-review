@@ -1,4 +1,6 @@
+# Voice: a house cat's one-star review of its owner's work-from-home setup.
 REVIEW = "One star. I attend every video call, contributing 'jjjjjjjj.' He mutes me, then serves dinner late. Chair remains his."
+assert 0 < len(REVIEW) <= 130, "review must be 1-130 characters"
 
 import os
 
